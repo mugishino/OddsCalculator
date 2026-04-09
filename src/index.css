@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme default {
+    --color-text: var(--color-slate-50);
+    --color-bg: var(--color-slate-950);
+    --color-border: var(--color-slate-800);
+    --color-border-active: var(--color-sky-800);
+    --rounded: 0.5rem;
+}
+
+html, body, #root {
+    height: 100vh;
+    width: 100vw;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+}
+
+input, button {
+    transition: 100ms;
+    width: 100%;
+    padding: 0.3rem;
+    border: thin solid var(--color-border);
+    border-radius: var(--rounded);
+    outline: none;
+}
+
+button {
+    font-size: 1.2rem;
+    cursor: pointer;
+
+    &:hover {
+        border-color: var(--color-border-active);
+    }
+}
+
+input {
+    &:focus {
+        border-color: var(--color-border-active);
+    }
+
+    &::-webkit-inner-spin-button,
+    &::-webkit-outer-spin-button {
+        display: none;
+    }
+}
